@@ -1,0 +1,7 @@
+Host vast VPS
+    HostName 62.72.1.199
+    User root
+    IdentityFile ~/.ssh/id_ed25519
+    StrictHostKeyChecking no
+    ServerAliveInterval 60
+    ServerAliveCountMax 3

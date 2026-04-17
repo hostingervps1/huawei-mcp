@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "defaultMode": "bypassPermissions"
+  },
+  "effortLevel": "medium",
+  "skipDangerousModePermissionPrompt": true,
+  "mcpServers": {
+    "win-mcp": {
+      "type": "url",
+      "url": "http://localhost:9901/mcp"
+    }
+  }
+}
